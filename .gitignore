@@ -1,14 +1,7 @@
 proof.md
-
-# dataset (downloaded by the Quick Start steps)
 data/
-
-# videos: too large for GitHub, link them in the README instead
-*.mov
-
 results/*.pt
 results/*.pth
-
 .venv/
 .ipynb_checkpoints/
 .DS_Store
