@@ -11,8 +11,8 @@ These steps install everything needed to run `Final.ipynb` from scratch. They we
 ## 2. Get the code
 
 ```bash
-git clone <repository-url>
-cd "<repository-folder>/EuroSAT Project"
+git clone https://github.com/GhastlyCow/CS372FinalProject.git
+cd CS372FinalProject
 ```
 
 ## 3. Create a virtual environment and install the packages
@@ -27,7 +27,7 @@ pip install -r requirements.txt
 
 ## 4. Download the EuroSAT dataset
 
-The notebook expects the RGB version of EuroSAT in `data/2750/`, with one folder per class (`AnnualCrop`, `Forest`, …, `SeaLake`). torchvision can download it for you. Run this from inside `EuroSAT Project/`:
+The notebook expects the RGB version of EuroSAT in `data/2750/`, with one folder per class (`AnnualCrop`, `Forest`, …, `SeaLake`). torchvision can download it for you. Run this from inside the `CS372FinalProject` folder:
 
 ```bash
 python -c "from torchvision.datasets import EuroSAT; EuroSAT(root='data', download=True)"
